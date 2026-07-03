@@ -129,7 +129,7 @@ Use the [template](./plan-template.md) as the output structure. Save to: `gudasp
 
 📋 下一步:
 1. 输入 /clear
-2. 输入 /gudaspec:impl $ARGUMENTS
+2. 输入 /gudaspec implementation $ARGUMENTS
 ```
 
 ## Exit Criteria
